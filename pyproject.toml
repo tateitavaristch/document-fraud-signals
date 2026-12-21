@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "document-fraud-signals"
+version = "0.1.0"
+description = "Defensive, explainable document-inconsistency signals from structured fields and file metadata (human-review score, synthetic data only)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+document-fraud-signals = "document_fraud_signals.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
